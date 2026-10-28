@@ -1,0 +1,35 @@
+usage: rdwr_phy62x2.py [-h] [--port PORT] [--baud BAUD] [--allerase] [--erase]
+                       [--reset] [--start START] [--write WRITE] [--tm]
+                       [--next] [--debug]
+                       {wh,we,wf,wc,er,ew,ea,rc,rf,i} ...
+
+PHY62x2/ST17H66B/TG7100B Utility version 01.03.25
+
+positional arguments:
+  {wh,we,wf,wc,er,ew,ea,rc,rf,i}
+                        Run rdwr_phy62x2.py {command} -h for additional help
+    wh                  Write hex file to Flash
+    we                  Write bin file to Flash with sectors erases
+    wf                  Write bin file to Flash without sectors erases
+    wc                  Write bin file to chip bus address
+    er                  Erase Region (sectors) of Flash
+    ew                  Erase Flash Work Area
+    ea                  Erase All Flash (MAC, ChipID/IV)
+    rc                  Read chip bus address to binary file
+    rf                  Read all Flash
+    i                   Chip Information
+
+options:
+  -h, --help            show this help message and exit
+  --port, -p PORT       Serial port device
+  --baud, -b BAUD       Set Port Baud rate (115200, 250000, 500000, 1000000)
+  --allerase, -a        Pre-processing: All Chip Erase
+  --erase, -e           Pre-processing: Erase Flash work area
+  --reset, -r           Post-processing: Reset
+  --start, -s START     Application start address for hex writer (default:
+                        0x1fff1838)
+  --write, -w WRITE     Flash starting address for hex writer (default:
+                        0x00005000)
+  --tm, -t              If pin TM is set "1"
+  --next, -n            Next commands (skip startup)
+  --debug, -d           Debug

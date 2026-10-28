@@ -395,7 +395,7 @@ class phyflasher:
 		self._port.flushInput()
 		time.sleep(0.1)
 		print('PHY62x2/TG7100B: Release RST_N if RTS is not connected...')
-		print('ST17H66B: Turn on the power...')
+		print('PHY6252/ST17H66B: Turn on the power...')
 		self._port.setDTR(False) #TM  (hi)
 		self._port.setRTS(False) #RSTN (hi)
 		self._port.timeout = 0.04
